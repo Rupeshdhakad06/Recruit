@@ -1,0 +1,100 @@
+.join-room {
+    width: 100%;
+    display: grid;
+    place-items: center;
+    margin: 7rem 0;
+    padding-inline: 1rem;
+
+    .join-form {
+        margin: 1rem;
+        width: 100%;
+        max-width: 42rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border-radius: 3.5rem;
+        background-color: $surface-300;
+
+        .form-heading {
+            padding: 3rem;
+            background-color: $surface-200;
+            width: 100%;
+            border-radius: 3.5rem 3.5rem 0rem 0rem;
+            text-align: center;
+            letter-spacing: 2.5px;
+        }
+
+        .form-input {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 3rem 4rem 3rem;
+
+            input {
+                height: 6rem;
+                background-color: $surface-200;
+                border-radius: 5rem;
+                padding: 1rem 3rem;
+                font-size: 2rem;
+                letter-spacing: 1px;
+                color: white;
+                text-align: center;
+            }
+
+            .radio-group {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                gap: 1.6rem;
+                align-items: center;
+
+                label {
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    font-size: 1.8rem;
+                    color: white;
+                }
+
+                input[type="radio"] {
+                    width: 2rem;
+                    height: 2rem;
+                    accent-color: $primary-500;
+                }
+            }
+
+            button {
+                margin-block-start: 1rem;
+                padding: 1rem 2rem;
+                background-color: $primary-500;
+                color: white;
+                border: none;
+                border-radius: 2.5rem;
+                font-size: 2rem;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                    background-color: darken($primary-500, 10%);
+                }
+            }
+        }
+    }
+}
+
+.loading{
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+}
+
+
+@media(max-width:400px){
+    .join-room .join-form .form-input{
+        padding :2rem 1.5rem 4rem 1.5rem;
+    }
+}
